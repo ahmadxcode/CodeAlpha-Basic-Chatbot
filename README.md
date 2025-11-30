@@ -51,9 +51,6 @@ To make the project more interactive and modern, I built the complete UI using *
 
 ---
 
-## 📸 Screenshots  
-(Add 1–2 screenshots from your app here)
-
 ---
 
 ## ▶️ How to Run the Project
